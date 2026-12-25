@@ -295,3 +295,23 @@ export const checkName = (name) => {
   const infoName = /^[a-zA-Z]+$/;
   return !!name.match(infoName);
 };
+
+/**
+ * @function factorial
+ * @desc calculate factorial of a given number
+ * @param {number} number- the number to calculate factorial.
+ * @returns {number} factorial result?
+ */
+export const factorial = (number) => {
+  if (!Number.isInteger(number) || number < 0) {
+    return false;
+  }
+
+  let result = 1;
+
+  for (let i = 1; i <= number; i += 1) {
+    result *= i;
+  }
+
+  return result;
+};

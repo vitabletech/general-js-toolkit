@@ -9,6 +9,7 @@ import {
   simpleinterest,
   checkEmail,
   checkNumber,
+  factorial,
 } from '../util';
 
 it('checkIsEmpty returns true for empty string', () => {
@@ -81,4 +82,25 @@ it('squaring the number', () => {
 
 it('Checking input number is number', () => {
   expect(checkNumber('123')).toBe(true);
+});
+
+// factorial
+it('factorial returns the factorial of a number', () => {
+  expect(factorial(5)).toBe(120);
+});
+
+it('factorial returns 1 for zero', () => {
+  expect(factorial(0)).toBe(1);
+});
+
+it('factorial returns 1 for one', () => {
+  expect(factorial(1)).toBe(1);
+});
+
+it('factorial returns false for negative numbers', () => {
+  expect(factorial(-2)).toBe(false);
+});
+
+it('factorial returns false for decimal numbers', () => {
+  expect(factorial(2.5)).toBe(false);
 });

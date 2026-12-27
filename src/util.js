@@ -217,7 +217,7 @@ export const reverse = (entVal) => entVal.split('').reverse().join('');
 export const exponents = (baseNumber, exponentNumber) => {
   let exp = 1;
   for (let i = 1; i <= exponentNumber; i += 1) {
-    exp = baseNumber * exponentNumber;
+    exp *= baseNumber;
   }
   return exp;
 };

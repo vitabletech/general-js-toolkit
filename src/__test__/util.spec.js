@@ -9,6 +9,7 @@ import {
   simpleinterest,
   checkEmail,
   checkNumber,
+  exponents,
 } from '../util';
 
 it('checkIsEmpty returns true for empty string', () => {
@@ -81,4 +82,21 @@ it('squaring the number', () => {
 
 it('Checking input number is number', () => {
   expect(checkNumber('123')).toBe(true);
+});
+
+// exponent
+test('exponents calculates power correctly', () => {
+  expect(exponents(2, 3)).toBe(8);
+});
+
+test('exponents returns 1 when exponent is zero', () => {
+  expect(exponents(5, 0)).toBe(1);
+});
+
+test('exponents calculates power for exponent one', () => {
+  expect(exponents(7, 1)).toBe(7);
+});
+
+test('exponents calculates power for base one', () => {
+  expect(exponents(1, 5)).toBe(1);
 });
